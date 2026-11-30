@@ -340,7 +340,7 @@ found internationalization the one documented Omeka requirement the module does 
 | M8.5 | A README section for translators | done: README "Translating" (no note: a text change, measured by SPEC-008 AC18's test) |
 | M8.6 | Release 0.1.3, with the upgrade from 0.1.2 measured | done: [`notes/step-65-release-0-1-3.md`](../notes/step-65-release-0-1-3.md) |
 | M8.7 | The maintenance rhythm: trust lists, verifier, Omeka S, PHP, actions, releases | done: [`docs/maintenance.md`](maintenance.md) |
-| M8.8 | Registration on omeka.org, at Maurice's decision; the release checked against omeka.org's requirements first | submitted 2026-11-11: [`notes/step-66-omeka-org-registration.md`](../notes/step-66-omeka-org-registration.md); the listing not yet measured |
+| M8.8 | Registration on omeka.org, at Maurice's decision; the release checked against omeka.org's requirements first | done: submitted 2026-11-11, listed with 0.1.0 to 0.1.5 (measured 2026-11-30): [`notes/step-66-omeka-org-registration.md`](../notes/step-66-omeka-org-registration.md) |
 | M8.9 | c2pa-verifier 0.10.1 (an icon that is not a hashed URI is `hashedURI.missing`), no module code changes | done: [`notes/step-67-verifier-0-10-1.md`](../notes/step-67-verifier-0-10-1.md); released in 0.1.4 (M8.10) |
 | M8.10 | Release 0.1.4, with the upgrade from 0.1.3 measured | done: [`notes/step-68-release-0-1-4.md`](../notes/step-68-release-0-1-4.md) |
 | M8.11 | c2pa-verifier 0.11.0 (the general box hash in a JPEG), measured before the minor; no module code changes | done: [`notes/step-69-verifier-0-11-0.md`](../notes/step-69-verifier-0-11-0.md); released in 0.1.5 (M8.12) |

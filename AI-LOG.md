@@ -1351,3 +1351,12 @@ README are where the disclosure lives.
   zip rebuilt from the tag (unpacked identical to the measured one) and the GitHub release with it
   (`5d0b8151…`, the same after `gh` and anonymous download).
 - Decided by Maurice: the release, the push, the tag and the GitHub release.
+
+## 2026-11-30: M8.8, the omeka.org listing measured
+
+- Model: Claude Opus 5.5, Claude Code CLI
+- Asked: "moet hier wat gebeuren?", then "ok, werk het bij en push maar".
+- Produced: the check of the repository (no issues, pull requests or alerts; CI green) and of the
+  listing on omeka.org (0.1.0 to 0.1.5, its download the 0.1.5 release asset by SHA-256); the
+  section "Listed" in `notes/step-66-omeka-org-registration.md` and the M8.8 rows.
+- Decided by Maurice: the push.

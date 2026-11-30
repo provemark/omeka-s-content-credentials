@@ -44,8 +44,20 @@ The form was filled in as follows:
 - the directory: `ContentCredentials`;
 - the contact email: Maurice's own, which is not recorded here.
 
-He submitted it on 2026-11-11. That the module is listed on omeka.org was not yet measured. It
-will be, once omeka.org has processed the form.
+He submitted it on 2026-11-11.
+
+## Listed
+
+Measured on 2026-11-30, after the releases 0.1.4 (2026-11-11) and 0.1.5 (2026-11-13):
+
+- `https://omeka.org/s/modules/ContentCredentials/` answers 200 and lists 0.1.0 to 0.1.5, each with
+  the constraint `^4.2.1`; "Download 0.1.5" is the newest.
+- Its download link is the GitHub release asset
+  `releases/download/v0.1.5/ContentCredentials-0.1.5.zip`; downloaded with `curl -sL`, its SHA-256
+  is `5d0b8151940f88b3d138d1c2495676c78dfbefb008cc561ccc08246ef90c18c4`, the hash of step 70.
+
+So the two releases after the registration reached omeka.org without a further step. When the
+listing first appeared was not measured.
 
 ## What changes from now on
 
