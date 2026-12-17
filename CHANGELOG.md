@@ -3,7 +3,11 @@
 This project follows the milestones in `docs/milestones.md`. Dates are the
 day the work was committed.
 
-## Unreleased
+## 0.1.6 (2026-12-17)
+
+The bundled verifier is 0.13.1, with a security fix. Entries checked before keep their verdict and
+evidence; to have existing media judged by the new verifier, use "Check all media" on the configure
+page. An installation of 0.1.5 is upgraded on Omeka's modules page.
 
 - Security: bundles c2pa-verifier 0.13.1, which fixes two cases in which a file was reported as
   verified although the hash that binds the credentials to the image did not match, or was not
