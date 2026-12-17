@@ -1376,3 +1376,15 @@ README are where the disclosure lives.
   - `tools/env/reset.sh` and `composer check`, exit 0 (unit 357, integration 152, release 24).
 - Reasoned: no module code changes; stored entries keep their verdicts and evidence.
 - Decided by Maurice: the update. The push and a release are open.
+
+## 2026-12-17: M8.14, release 0.1.6
+
+- Model: Claude Opus 5.5, Claude Code CLI
+- Asked: "ja" to preparing 0.1.6, then "ja" to publishing it.
+- Produced: the version commit, the measurement of the upgrade from 0.1.5, the tag, the release with
+  its text, the download checks and `notes/step-72-release-0-1-6.md`.
+- Measured: the rows byte-identical after the upgrade; two new uploads get the verdicts of 0.13.1;
+  `composer check` exit 0 (357, 152, 24); CI 9 of 9 before the tag; the tag's build unpacked
+  identical to the measured one; the download with `gh` and anonymously equal to the release text's
+  SHA-256.
+- Decided by Maurice: the release, the push, the tag.
