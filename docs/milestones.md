@@ -347,3 +347,4 @@ found internationalization the one documented Omeka requirement the module does 
 | M8.12 | Release 0.1.5, with the upgrade from 0.1.4 measured | done: [`notes/step-70-release-0-1-5.md`](../notes/step-70-release-0-1-5.md) |
 | M8.13 | c2pa-verifier 0.13.1 (two cases of a wrong `Trusted` fixed; the multi-asset hash), measured first; no module code changes | done: [`notes/step-71-verifier-0-13-1.md`](../notes/step-71-verifier-0-13-1.md); released in 0.1.6 (M8.14) |
 | M8.14 | Release 0.1.6, a security release, with the upgrade from 0.1.5 measured | done: [`notes/step-72-release-0-1-6.md`](../notes/step-72-release-0-1-6.md) |
+| M8.15 | The advisory in Pint, a development tool: 1.32.1 to 1.33.0 | done: [`notes/step-73-pint-advisory.md`](../notes/step-73-pint-advisory.md); no release needed |

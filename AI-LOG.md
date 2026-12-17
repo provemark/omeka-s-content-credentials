@@ -1388,3 +1388,11 @@ README are where the disclosure lives.
   identical to the measured one; the download with `gh` and anonymously equal to the release text's
   SHA-256.
 - Decided by Maurice: the release, the push, the tag.
+
+## 2026-12-17: M8.15, the advisory in Pint
+
+- Model: Claude Opus 5.5, Claude Code CLI
+- Asked: "ja" to pushing the record of 0.1.6 and updating Pint.
+- Produced: `composer.lock` (Pint 1.32.1 → 1.33.0), `notes/step-73-pint-advisory.md`, M8.15.
+- Measured: `composer audit` clean; `composer check` exit 0 (357, 152, 24).
+- Decided by Maurice: the update and the push.
