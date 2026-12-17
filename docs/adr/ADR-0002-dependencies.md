@@ -38,6 +38,9 @@ find.
   minor release at a time (in 0.x a minor release may break).
   *2026-11-13 (step 69):* `^0.11`, verifier 0.11.0 (the general box hash
   in a JPEG); measured first, no module code changed.
+  *2026-12-17 (step 71):* `^0.13.1`, verifier 0.13.1 (two cases of a wrong
+  `Trusted` fixed, so the patch is the floor); measured first, no module
+  code changed.
 
 **Development (`require-dev`):** the tools of `composer check`, the same
 as in the sister projects:

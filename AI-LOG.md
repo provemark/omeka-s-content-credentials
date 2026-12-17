@@ -1360,3 +1360,19 @@ README are where the disclosure lives.
   listing on omeka.org (0.1.0 to 0.1.5, its download the 0.1.5 release asset by SHA-256); the
   section "Listed" in `notes/step-66-omeka-org-registration.md` and the M8.8 rows.
 - Decided by Maurice: the push.
+
+## 2026-12-17: M8.13, c2pa-verifier 0.13.1
+
+- Model: Claude Opus 5.5, Claude Code CLI
+- Asked: "deze module moet een update omdat de verifier is vernieuwd."
+- Produced: `composer.json` (`^0.11` → `^0.13.1`) and `composer.lock` (v0.11.0 → v0.13.1); ADR-0002,
+  `docs/maintenance.md` and the CHANGELOG (Unreleased); `notes/step-71-verifier-0-13-1.md`; M8.13 in
+  `docs/milestones.md`.
+- Measured:
+  - The evidence format is unchanged between v0.11.0 and v0.13.1.
+  - 814 files under the module's bundled trust settings, DigiCert off and on, 1,628 runs per
+    version, 0 exceptions: the module's fixtures keep their verdicts and evidence; 26 of the
+    verifier's probes change verdict; `Trusted` stays at 6.
+  - `tools/env/reset.sh` and `composer check`, exit 0 (unit 357, integration 152, release 24).
+- Reasoned: no module code changes; stored entries keep their verdicts and evidence.
+- Decided by Maurice: the update. The push and a release are open.

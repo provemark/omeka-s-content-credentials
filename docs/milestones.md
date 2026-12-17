@@ -345,3 +345,4 @@ found internationalization the one documented Omeka requirement the module does 
 | M8.10 | Release 0.1.4, with the upgrade from 0.1.3 measured | done: [`notes/step-68-release-0-1-4.md`](../notes/step-68-release-0-1-4.md) |
 | M8.11 | c2pa-verifier 0.11.0 (the general box hash in a JPEG), measured before the minor; no module code changes | done: [`notes/step-69-verifier-0-11-0.md`](../notes/step-69-verifier-0-11-0.md); released in 0.1.5 (M8.12) |
 | M8.12 | Release 0.1.5, with the upgrade from 0.1.4 measured | done: [`notes/step-70-release-0-1-5.md`](../notes/step-70-release-0-1-5.md) |
+| M8.13 | c2pa-verifier 0.13.1 (two cases of a wrong `Trusted` fixed; the multi-asset hash), measured first; no module code changes | done: [`notes/step-71-verifier-0-13-1.md`](../notes/step-71-verifier-0-13-1.md); not yet released |

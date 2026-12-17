@@ -3,6 +3,17 @@
 This project follows the milestones in `docs/milestones.md`. Dates are the
 day the work was committed.
 
+## Unreleased
+
+- Security: bundles c2pa-verifier 0.13.1, which fixes two cases in which a file was reported as
+  verified although the hash that binds the credentials to the image did not match, or was not
+  vouched for by the signer. Neither can be used without the key of a trusted signer. It also fixes
+  a small file that could exhaust PHP's memory. (2026-12-17)
+- Changed: a file made of several parts, such as a photo with a gain map, from which only a part the
+  signer marked optional was removed is no longer reported as not valid. A time-stamp from an
+  authority whose certificate breaks the rules is ignored, instead of making the file not valid.
+  Entries checked before keep the verdict they were checked with. (2026-12-17)
+
 ## 0.1.5 (2026-11-13)
 
 The bundled verifier is 0.11.0. Entries checked before keep their verdict and evidence; an
